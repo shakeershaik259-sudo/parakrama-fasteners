@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://shakeershaik259-sudo.github.io/parakrama-fasteners/sitemap.xml
